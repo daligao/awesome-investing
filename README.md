@@ -95,3 +95,13 @@ First, before you start to invest why not learn a thing or two?
 
 ❤️ = personal favorite
 
+
+
+# Tools & Simulators
+
+| Link          | Description   |
+|:--------------|:--------------|
+|[Warren Buffett Life Simulator](https://ordinarymantrying.com/tools/buffett-simulator.html)|Face 7 pivotal decisions from Buffett's career — blind — before seeing what he actually chose. Free, no sign-up.|
+|[Value Investing Calculator](https://ordinarymantrying.com/tools/value-investing-calculator.html)|Estimate intrinsic value using Buffett-style DCF inputs. Free.|
+|[10x Stock Screener](https://ordinarymantrying.com/tools/10x-stock-screener.html)|Filter stocks by moat indicators, management quality, and margin of safety. Free.|
+|[Investment Punch Card](https://ordinarymantrying.com/tools/investment-punch-card.html)|The 20-decision limit rule as a lifetime investment tracker. Inspired by Charlie Munger.|
