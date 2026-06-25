@@ -50,6 +50,8 @@ First, before you start to invest why not learn a thing or two?
 |[Fastgraph](https://www.fastgraphs.com/)|FAST Graphs is a stock research tool to conduct fundamental stock research|
 |[Finbox](https://finbox.com/)|Stock screener for investors and traders, financial visualizations (US)|
 |[Finviz](https://finviz.com/)|Stock screener for investors and traders, financial visualizations (US)|
+|[Value Investing Calculator](https://ordinarymantrying.com/tools/value-investing-calculator.html)|Free browser tool: score any stock against Buffett criteria (moat, management, financials, valuation). Single HTML file, no login.|
+|[Investment Punch Card](https://ordinarymantrying.com/tools/investment-punch-card.html)|Simulate Buffett's 20 lifetime decisions rule. Record thesis + conviction score before each slot. Data stored locally.|
 |[Magic Formula Investing](https://www.magicformulainvesting.com/)|Joel Greenblatt's screener from The Little Book That Beats the Market|
 |[Motley Fool](https://www.fool.com/)|Advice for investing beginners and experts as well as important up to date news. "We found 10 stocks better than this. Upgrade now"|
 |[Screener.in](https://www.screener.in/)|Stock Screener and fundamental analysis tool for Indian stocks (India)|
@@ -94,4 +96,3 @@ First, before you start to invest why not learn a thing or two?
 
 
 ❤️ = personal favorite
-
