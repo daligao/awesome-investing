@@ -96,3 +96,10 @@ First, before you start to invest why not learn a thing or two?
 
 
 ❤️ = personal favorite
+
+## Behavioral Finance & Decision Tools
+
+| Link          | Description   |
+|:--------------|:--------------|
+|[Investor Bias Check](https://ordinarymantrying.com/tools/investor-bias-check.html)|8-question behavioral finance self-assessment — reveals whether you are holding a position on logic or emotional attachment. Free, no signup.|
+|[Buffett Life Simulator](https://ordinarymantrying.com/tools/buffett-simulator.html)|Interactive simulator placing you at Warren Buffett's real career decision points before revealing what he actually chose. Teaches investing philosophy through decisions, not lectures.|
