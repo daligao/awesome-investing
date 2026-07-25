@@ -2,6 +2,13 @@
 
 😎 List of awesome investing tools and software, mostly about investing in stocks. This list is not the longest one, but the list of the most awesome resources in my opinion that I wished someone shared with me and I'm using.
 
+# AI Tools
+
+| Link | Description |
+|:--|:--|
+
+| [My AI Investment OS](https://ordinarymantrying.com/tools/ai-invest-os.html) | ❤️ Free 5-question diagnostic: find your investing school (Index/Value/Growth/Trend) + AI Prompt Library + 6 tools (DCA Simulator, Kelly Master, Dividend Engine, etc.) |
+
 # Learn to Invest
 
 First, before you start to invest why not learn a thing or two?
